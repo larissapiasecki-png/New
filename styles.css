@@ -1,0 +1,82 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #1f2937;
+  background: #f6f7fb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: #f6f7fb; }
+.app-shell { min-height: 100vh; padding: 20px 14px; }
+.container { max-width: 1100px; margin: 0 auto; }
+.card {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+.hero { margin-bottom: 16px; }
+.hero h1 { margin: 10px 0 8px; font-size: 32px; }
+.hero p { margin: 0; color: #6b7280; }
+.pill {
+  display: inline-block;
+  background: #eef2ff;
+  color: #4338ca;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 700;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.tabs button, .button-row button {
+  border: none;
+  border-radius: 14px;
+  padding: 12px 16px;
+  background: #111827;
+  color: white;
+  font-weight: 700;
+}
+.tabs button { background: white; color: #374151; border: 1px solid #e5e7eb; }
+.tabs button.active { background: #111827; color: white; }
+.button-row { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.button-row .secondary { background: #e5e7eb; color: #111827; }
+.grid { display: grid; gap: 16px; }
+.two-col { grid-template-columns: 1fr; }
+.cards-grid { grid-template-columns: repeat(2, 1fr); }
+.stat-card { min-height: 150px; }
+.muted { color: #6b7280; font-size: 14px; }
+.big-number { font-size: 34px; font-weight: 800; margin: 10px 0; }
+.small-text { color: #4b5563; font-size: 14px; line-height: 1.5; }
+label { display: block; margin: 12px 0 6px; font-weight: 700; }
+input, select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 14px;
+  font-size: 16px;
+}
+ul { padding-left: 18px; color: #4b5563; }
+.compat-box {
+  margin-top: 18px;
+  padding: 16px;
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+}
+.orders-list { display: grid; gap: 10px; }
+.order-item {
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fafafa;
+}
+@media (min-width: 800px) {
+  .two-col { grid-template-columns: 1fr 1fr; }
+  .cards-grid { grid-template-columns: repeat(3, 1fr); }
+}
